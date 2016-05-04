@@ -1,5 +1,6 @@
 ## How to publish your vocab on ANDS RVA
-Adding vocabulary to the ANDS Research Vocabularies Australia (RVA) can be done through the website  (RVA Portal): https://vocabs.ands.org.au/
+Adding vocabulary to the ANDS Research Vocabularies Australia (RVA) can be done through the website  (RVA Portal): https://vocabs.ands.org.au/.
+
 Here are the steps:
 
 1. Create the vocabulary, which can be done either by:
