@@ -13,3 +13,11 @@ Here are the steps:
 Here are two samples of the ALA vocabs published on ANDS RVA:
 - https://demo.ands.org.au/vocabs/ala-typestatus
 - https://demo.ands.org.au/vocabs/dwc-basis-of-records
+
+## How to use published vocabs in your app
+There are two options available:
+
+1. Using widgets:
+https://demo.ands.org.au/vocabs/vocabs/page/widget_explorer
+2. Using web APIs:
+http://developers.ands.org.au/services/vocabulary_api/ 
