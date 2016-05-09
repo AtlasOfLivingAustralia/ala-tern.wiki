@@ -22,7 +22,7 @@ https://demo.ands.org.au/vocabs/vocabs/page/widget_explorer
 2. Using web APIs:
 http://developers.ands.org.au/services/vocabulary_api/ 
 
-After discussion with ADNS, it's been understood that the APIs are not available for user supplied vocabs and are limited only to three vocabs:
+After discussion with ADNS, it's been understood that the APIs are not available for user supplied vocabs and are limited only to these three:
 
 - rifcs15
 - anzsrc-for
