@@ -15,15 +15,19 @@ Here are two samples of the ALA vocabs published on ANDS RVA:
 - https://demo.ands.org.au/vocabs/dwc-basis-of-records
 
 ## How to use published vocabs in your app
-There are two options available:
+There are two options:
 
 1. Using widgets:
 https://demo.ands.org.au/vocabs/vocabs/page/widget_explorer
 2. Using web APIs:
-http://developers.ands.org.au/services/vocabulary_api/ 
+https://documentation.ands.org.au/display/DOC/Linked+Data+API
 
-After discussion with ADNS, it's been understood that the APIs are not available for user supplied vocabs and are limited only to these three:
+## DwC Examples
 
-- rifcs15
-- anzsrc-for
-- anzsrc-seo
+Here are some API entries for the _basisOfRecord_ vocab:
+
+- List of concepts: http://demo.ands.org.au/repository/api/lda/ala/dwc-basis-of-records/1-0/concept.json?_page=0&_pageSize=500
+- Searching for a concept: http://demo.ands.org.au/repository/api/lda/ala/dwc-basis-of-records/1-0/concept.json?labelcontains=fos&_page=0&_pageSize=500
+
+   _This returns the terms containing "fos"._
+- Gives the description about the term "FossilSpecimen": http://demo.ands.org.au/repository/api/lda/ala/dwc-basis-of-records/1-0/resource.json?uri=https://ala.org.au/dwc/basisOfRecord/FossilSpecimen
